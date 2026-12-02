@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 3.258
+    CAYENNE_EOT_ECM: null
   response: 7E8056211BD1FD1
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 3.6848
+    CAYENNE_EOT_ECM: null
   response: 7E8056211BD23FC
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 3.7924
+    CAYENNE_EOT_ECM: null
   response: 7E8056211BD2509

@@ -1,26 +1,26 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.2028
+    CAYENNE_EOT_ECM: 27.6
   response: 7E8056211BD0BBF
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.2044
+    CAYENNE_EOT_ECM: 28
   response: 7E8056211BD0BC3
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.2064
+    CAYENNE_EOT_ECM: 28.5
   response: 7E8056211BD0BC8
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.4512
+    CAYENNE_EOT_ECM: 89.7
   response: 7E8056211BD0E2C
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.4528
+    CAYENNE_EOT_ECM: 90.1
   response: 7E8056211BD0E30
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.4544
+    CAYENNE_EOT_ECM: 90.5
   response: 7E8056211BD0E34
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.4564
+    CAYENNE_EOT_ECM: 91
   response: 7E8056211BD0E39
 - expected_values:
-    CAYENNE_OIL_LEVEL_WARN: 1.458
+    CAYENNE_EOT_ECM: 91.4
   response: 7E8056211BD0E3D
