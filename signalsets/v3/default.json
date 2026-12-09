@@ -80,19 +80,19 @@
   "signals": [
     {"id": "CAYENNE_EOT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine oil temperature", "description": "Scaling is unknown, needs further validation."}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0302"}, "freq": 900, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0302"}, "freq": 900, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_DRIVE_TIME", "path": "Stats", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "hours" }, "name": "Total drive time"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0303"}, "freq": 900, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0303"}, "freq": 900, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_DRIVE_TIME_ECO", "path": "Stats", "fmt": { "len": 8, "max": 100, "div": 2.5, "unit": "percent" }, "name": "Driving time (eco)", "description": "Value may be wrong, needs more validation. Proportion of time spent driving in eco mode"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0304"}, "freq": 900, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0304"}, "freq": 900, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_DRIVE_TIME_SPORT", "path": "Stats", "fmt": { "len": 8, "max": 100, "div": 2.5, "unit": "percent" }, "name": "Driving time (sport)", "description": "Value may be wrong, needs more validation. Proportion of time spent driving in sport mode"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0305"}, "freq": 900, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0305"}, "freq": 900, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_DRIVE_TIME_MANUAL", "path": "Stats", "fmt": { "len": 8, "max": 100, "div": 2.5, "unit": "percent" }, "name": "Driving time (manual)", "description": "Value may be wrong, needs more validation. Proportion of time spent driving in manual mode"}
   ]},
@@ -105,19 +105,19 @@
         }}
     }
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1B"}, "freq": 0.25, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1B"}, "freq": 0.25, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_TIRE_FL_SPD", "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1C"}, "freq": 0.25, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1C"}, "freq": 0.25, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_TIRE_FR_SPD", "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1D"}, "freq": 0.25, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1D"}, "freq": 0.25, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_TIRE_RL_SPD", "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1E"}, "freq": 0.25, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1E"}, "freq": 0.25, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_TIRE_RR_SPD", "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]}

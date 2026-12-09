@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222B1D|f=2019-;-2010
+test_cases:
+- expected_values:
+    CAYENNE_TIRE_RL_SPD: 0
+  response: 7E905622B1D0000
+- expected_values:
+    CAYENNE_TIRE_RL_SPD: 3.4
+  response: 7E905622B1D0022
