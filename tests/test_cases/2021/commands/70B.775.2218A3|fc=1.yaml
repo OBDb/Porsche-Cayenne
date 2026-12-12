@@ -1,6 +1,16 @@
 command_id: 70B.775.2218A3|fc=1
 test_cases:
 - expected_values:
+    CAYENNE_TP_RR: 2.225
+  response: |-
+    775100C6218A32256AF
+    77521C120593360FFAA
+- expected_values:
+    CAYENNE_TP_RR: 2.25
+  response: |-
+    775100C6218A32256AF
+    77521C1205A3560FFAA
+- expected_values:
     CAYENNE_TP_RR: null
   response: |-
     775100C6218A32256AF
