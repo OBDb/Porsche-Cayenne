@@ -68,6 +68,14 @@
   "signals": [
     {"id": "CAYENNE_WNDSHLD_TEMP", "path": "Climate", "fmt": { "len": 8, "max": 108.08, "min": -38.8, "mul": 0.576, "add": -38.8, "unit": "celsius" }, "name": "Windshield temperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1040"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "CAYENNE_SG_FUEL_VOL", "path": "Fuel", "fmt": { "len": 8, "max": 67.32, "mul": 33, "div": 125, "unit": "gallons" }, "name": "Fuel volume", "description": "Experimental for the 2016 Cayenne Turbo."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1062"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "CAYENNE_SG_FAN_REQ", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "nullmax": 100.0039215686, "unit": "percent" }, "name": "Radiator fan request", "description": "Experimental for the 2016 Cayenne Turbo."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BA"}, "freq": 15, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_OIL_LEVEL", "path": "Fluids", "fmt": { "len": 16, "max": 26.2, "div": 2500, "unit": "centimeters" }, "name": "Oil level"}
@@ -79,6 +87,18 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11BE"}, "freq": 1, "dbgfilter": { "to": 2010, "years": [2012, 2013, 2014, 2017, 2018, 2019, 2020, 2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_EOT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine oil temperature", "description": "Scaling is unknown, needs further validation."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3002"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "CAYENNE_SG_EOT", "path": "Engine", "fmt": { "len": 8, "max": 419, "min": -40, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Engine oil temperature", "description": "Experimental for the 2016 Cayenne Turbo."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3808"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "CAYENNE_SG_OIL_LVL", "path": "Engine", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "millimeters" }, "name": "Engine oil level", "description": "Experimental for the 2016 Cayenne Turbo."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3822"}, "freq": 30, "filter": { "years": [2016] },
+  "signals": [
+    {"id": "CAYENNE_SG_OIL_P", "path": "Engine", "fmt": { "len": 16, "max": 157.5360576923, "div": 416, "unit": "psi" }, "name": "Engine oil pressure", "description": "Experimental for the 2016 Cayenne Turbo."}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "0302"}, "freq": 900, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
   "signals": [
@@ -120,6 +140,26 @@
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "2B1E"}, "freq": 0.25, "filter": { "to": 2010, "from": 2019 }, "dbgfilter": { "to": 2020, "years": [2024], "from": 2027 },
   "signals": [
     {"id": "CAYENNE_TIRE_RR_SPD", "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "948C"}, "freq": 30, "filter": { "years": [2014, 2015, 2016, 2017] },
+  "signals": [
+    {"id": "CAYENNE_SG_ENG_TQ", "path": "Transmission", "fmt": { "len": 16, "max": 48299.295, "mul": 737, "div": 1000, "unit": "poundFoot" }, "name": "Reported engine torque, unsigned", "description": "Experimental for the 2014–2017 Cayenne automatic."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A002"}, "freq": 5, "filter": { "years": [2014, 2015, 2016, 2017] },
+  "signals": [
+    {"id": "CAYENNE_SG_INPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission input speed", "description": "Experimental for the 2014–2017 Cayenne automatic."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 30, "filter": { "years": [2014, 2015, 2016, 2017] },
+  "signals": [
+    {"id": "CAYENNE_SG_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 419, "min": -40, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission fluid temperature", "description": "Experimental for the 2014–2017 Cayenne automatic."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A022"}, "freq": 5, "filter": { "years": [2014, 2015, 2016, 2017] },
+  "signals": [
+    {"id": "CAYENNE_SG_OUTPUT_RPM", "path": "Transmission", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Transmission output speed", "description": "Experimental for the 2014–2017 Cayenne automatic."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A06A"}, "freq": 5, "filter": { "years": [2014, 2015, 2016, 2017] },
+  "signals": [
+    {"id": "CAYENNE_SG_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 253, "min": -2, "add": -2, "unit": "scalar" }, "name": "Gear display code", "description": "Experimental for the 2014–2017 Cayenne automatic."}
   ]}
 ]
 }

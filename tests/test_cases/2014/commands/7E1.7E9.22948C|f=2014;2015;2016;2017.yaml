@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2014–2017 Cayenne automatic.
+command_id: 7E1.7E9.22948C|f=2014;2015;2016;2017
+test_cases:
+- expected_values:
+    CAYENNE_SG_ENG_TQ: 0.0
+  response: '7E90562948C0000'
+- expected_values:
+    CAYENNE_SG_ENG_TQ: 223.311
+  response: '7E90562948C012F'
