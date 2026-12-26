@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2016 Cayenne Turbo.
+command_id: 7E0.7E8.223808|f=2016
+test_cases:
+- expected_values:
+    CAYENNE_SG_OIL_LVL: 0.0
+  response: '7E8056238080000'
+- expected_values:
+    CAYENNE_SG_OIL_LVL: 36.1875
+  response: '7E8056238080243'
